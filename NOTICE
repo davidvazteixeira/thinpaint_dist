@@ -1,0 +1,34 @@
+ThinPaint
+=========
+
+ThinPaint is an independent FLTK implementation of a simple paint program,
+inspired by the feature set of KolourPaint (a KDE application).
+
+No Qt, KDE Frameworks, or KolourPaint source code is used or required by this
+project. The FLTK style library is bundled under third_party/fltk under its own
+license (LGPL with static-linking exception; see third_party/fltk/COPYING).
+
+The application code and icons in this repository are licensed under the GNU
+General Public License, version 2 or later. See LICENSE.
+
+Icon artwork
+============
+
+The temporary icon artwork in assets/kolourpaint is taken from the installed
+KolourPaint package and the Breeze icon theme:
+
+- KolourPaint tool icons: BSD-2-Clause, copyright Clarence Dang, Danny Allen,
+  Kristof Borrey and Nuno Pinheiro.
+- Breeze zoom/move and application icons: LGPL-3.0-or-later, copyright the
+  Breeze icon authors.
+
+See assets/kolourpaint/README.md and the copyright files of the respective
+packages for details. This artwork is intended to be replaced by custom
+ThinPaint artwork later.
+
+mruby
+=====
+
+ThinPaint embeds a vendored mruby 4.0.0 amalgamation under vendor/mruby for
+the optional automation layer. mruby is distributed under the MIT license;
+see vendor/mruby/LICENSE.
